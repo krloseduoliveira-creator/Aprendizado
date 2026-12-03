@@ -1,8 +1,8 @@
 # Nome do projeto
 
-## Introdução - EDU
+## Introdução 
 
-<span style="color:red">**Adicione um texto**</span>
+<span style="color:red">**EDU**</span>
 
 ## Dados do projeto
 
